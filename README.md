@@ -18,7 +18,7 @@ OptiMax helps you identify exactly which background apps are eating your RAM and
 
 ## 📥 Download
 
-**[Download OptiMax v1.0.0](<ضع رابط التحميل هنا لاحقاً>)**
+**[Download OptiMax v1.0.0](<https://github.com/santiagos7077-web/OptiMax/releases/tag/v1.0.0>)**
 
 > ⚠️ **Important:** Run as Administrator to allow OptiMax to manage system processes.
 
